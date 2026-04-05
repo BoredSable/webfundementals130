@@ -32,8 +32,9 @@ h1 {
     align-items: center;
 }
 
-th {
+th, a {
     margin: 30px;
+    place-items: center;
 }
 
 .topbutton {
